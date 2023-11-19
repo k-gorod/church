@@ -10,13 +10,15 @@ const BackgroundVideo: FC<IBackgroundVideo> = ({ src }) => {
   return (
     <div className="backgroundVideo_wrapper" style={{ zIndex: -2 }}>
       <video
+        preload="auto"
+        muted={true}
         className="backgroundVideo_video"
-        autoPlay
-        playsInline // to autoplay on ios
-        loop
-        muted
-        src={src}
-      />
+        loop={true}
+        playsInline={true} // to autoplay on ios
+        autoPlay={true}
+      >
+        <source src={src} type="video/mp4" />
+      </video>
     </div>
   );
 };
