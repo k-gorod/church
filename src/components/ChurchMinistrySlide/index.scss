@@ -3,7 +3,7 @@
 .slider_slide_ministry {
   height: 500px;
   width: 350px;
-  box-shadow: 1px 1px 5px 0px $light-up-yellow,
+  box-shadow: 1px 1px 5px 0px $theme1-text-primary,
     -3px -3px 10px 0px rgba(255, 255, 255, 0.5);
 
   &_shade {
@@ -29,8 +29,8 @@
   &_text {
     left: 50%;
     font-size: 20px;
-    color: $light-up-yellow;
-    text-shadow: 0 0 10px $light-up-yellow;
+    color: $theme1-text-primary;
+    text-shadow: 0 0 10px $theme1-text-primary;
     user-select: none;
     padding: 5px 10px 8px 10px;
     border-radius: 10px;

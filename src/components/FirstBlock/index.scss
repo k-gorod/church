@@ -14,7 +14,7 @@
         font-size: 100px;
         font-weight: 700;
         color: white;
-        text-shadow: 0 0 3px $light-up-yellow;
+        text-shadow: 0 0 3px $theme1-text-primary;
         margin: 0 0 20px 0;
         user-select: none;
 
@@ -24,7 +24,7 @@
       }
 
       &_desc {
-        color: $light-up-yellow;
+        color: $theme1-text-primary;
         padding: 0 40px;
 
         span {
