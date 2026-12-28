@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" preserveAspectRatio="xMidYMid slice" fill="none">
+  <defs>
+    <radialGradient id="sm-wave">
+      <stop stop-color="#f8dfae" stop-opacity=".46"/>
+      <stop offset=".18" stop-color="#efd19a" stop-opacity=".34"/>
+      <stop offset=".43" stop-color="#d9b677" stop-opacity=".19"/>
+      <stop offset=".68" stop-color="#c29b62" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#b58d57" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sm-ink" x1="0" x2=".8" y1="0" y2="1">
+      <stop stop-color="#f9e9c7" stop-opacity=".88"/>
+      <stop offset=".37" stop-color="#e8ca91" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#f4e3b9" stop-opacity=".68"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sm-wave{transform-box:view-box;transform-origin:380px 117px;opacity:.72;transform:scale(2.6);animation:sm-wave-spread 10.8s infinite,sm-wave-intensity 10.8s infinite}
+    .sm-cross{opacity:.94;animation:sm-cross 10.8s infinite}
+    .sm-draw{stroke-dasharray:1000 1000;stroke-dashoffset:0;animation:sm-draw 10.8s infinite}
+    .sm-tip{stroke-dasharray:27 1000;stroke-dashoffset:27;animation:sm-tip 10.8s infinite}
+    .sm-tipgroup{opacity:0;animation:sm-tipgroup 10.8s infinite}
+    @keyframes sm-wave-spread{
+      0%{transform:scale(.10);animation-timing-function:cubic-bezier(.32,0,.60,1)}
+      64%{transform:scale(5.72);animation-timing-function:cubic-bezier(.36,0,.42,1)}
+      83%,100%{transform:scale(.10)}
+    }
+    @keyframes sm-wave-intensity{
+      0%{opacity:.12;animation-timing-function:cubic-bezier(.28,0,.56,1)}
+      64%{opacity:1;animation-timing-function:cubic-bezier(.38,0,.48,1)}
+      83%,96%{opacity:0;animation-timing-function:ease-in-out}
+      100%{opacity:.12}
+    }
+    @keyframes sm-cross{
+      0%,3.5%,100%{opacity:0}
+      9%{opacity:.93}
+      56%,83%{opacity:.98;animation-timing-function:cubic-bezier(.38,0,.48,1)}
+      96%,98%{opacity:0}
+    }
+    @keyframes sm-draw{
+      0%{stroke-dashoffset:1000}
+      3.50000%{stroke-dashoffset:1000.00000;animation-timing-function:cubic-bezier(.333333,0.000000,.666667,0.333333)}
+      4.78750%{stroke-dashoffset:974.00000;animation-timing-function:cubic-bezier(.333333,0.316667,.666667,0.650000)}
+      8.40981%{stroke-dashoffset:820.00000;animation-timing-function:cubic-bezier(.333333,0.368421,.666667,0.701754)}
+      11.62855%{stroke-dashoffset:690.00000;animation-timing-function:cubic-bezier(.333333,0.468320,.666667,0.801653)}
+      12.98930%{stroke-dashoffset:655.00000;animation-timing-function:cubic-bezier(.333333,0.510638,.666667,0.843972)}
+      15.06045%{stroke-dashoffset:634.30751;animation-timing-function:cubic-bezier(.333333,0.162963,.666667,0.496296)}
+      17.39248%{stroke-dashoffset:612.00000;animation-timing-function:cubic-bezier(.333333,0.238596,.666667,0.571930)}
+      20.95785%{stroke-dashoffset:540.00000;animation-timing-function:cubic-bezier(.333333,0.363095,.666667,0.696429)}
+      25.57815%{stroke-dashoffset:430.00000;animation-timing-function:cubic-bezier(.333333,0.363636,.666667,0.696970)}
+      26.85521%{stroke-dashoffset:404.61803;animation-timing-function:cubic-bezier(.333333,0.283333,.666667,0.616667)}
+      29.42461%{stroke-dashoffset:350.00000;animation-timing-function:cubic-bezier(.333333,0.425926,.666667,0.759259)}
+      31.61996%{stroke-dashoffset:308.00000;animation-timing-function:cubic-bezier(.333333,0.492424,.666667,0.825758)}
+      33.83422%{stroke-dashoffset:287.28973;animation-timing-function:cubic-bezier(.333333,0.168498,.666667,0.501832)}
+      36.55235%{stroke-dashoffset:261.00000;animation-timing-function:cubic-bezier(.333333,0.239859,.666667,0.573192)}
+      39.58899%{stroke-dashoffset:200.00000;animation-timing-function:cubic-bezier(.333333,0.389694,.666667,0.723027)}
+      44.13422%{stroke-dashoffset:100.00000;animation-timing-function:cubic-bezier(.333333,0.447917,.666667,0.781250)}
+      49.27956%{stroke-dashoffset:30.00000;animation-timing-function:cubic-bezier(.333333,0.666667,.666667,1.000000)}
+      56%,96%{stroke-dashoffset:0}
+      98%,100%{stroke-dashoffset:1000}
+    }
+    @keyframes sm-tip{
+      0%{stroke-dashoffset:27}
+      3.50000%{stroke-dashoffset:27.00000;animation-timing-function:cubic-bezier(.333333,0.000000,.666667,0.333333)}
+      4.78750%{stroke-dashoffset:1.00000;animation-timing-function:cubic-bezier(.333333,0.316667,.666667,0.650000)}
+      8.40981%{stroke-dashoffset:-153.00000;animation-timing-function:cubic-bezier(.333333,0.368421,.666667,0.701754)}
+      11.62855%{stroke-dashoffset:-283.00000;animation-timing-function:cubic-bezier(.333333,0.468320,.666667,0.801653)}
+      12.98930%{stroke-dashoffset:-318.00000;animation-timing-function:cubic-bezier(.333333,0.510638,.666667,0.843972)}
+      15.06045%{stroke-dashoffset:-338.69249;animation-timing-function:cubic-bezier(.333333,0.162963,.666667,0.496296)}
+      17.39248%{stroke-dashoffset:-361.00000;animation-timing-function:cubic-bezier(.333333,0.238596,.666667,0.571930)}
+      20.95785%{stroke-dashoffset:-433.00000;animation-timing-function:cubic-bezier(.333333,0.363095,.666667,0.696429)}
+      25.57815%{stroke-dashoffset:-543.00000;animation-timing-function:cubic-bezier(.333333,0.363636,.666667,0.696970)}
+      26.85521%{stroke-dashoffset:-568.38197;animation-timing-function:cubic-bezier(.333333,0.283333,.666667,0.616667)}
+      29.42461%{stroke-dashoffset:-623.00000;animation-timing-function:cubic-bezier(.333333,0.425926,.666667,0.759259)}
+      31.61996%{stroke-dashoffset:-665.00000;animation-timing-function:cubic-bezier(.333333,0.492424,.666667,0.825758)}
+      33.83422%{stroke-dashoffset:-685.71027;animation-timing-function:cubic-bezier(.333333,0.168498,.666667,0.501832)}
+      36.55235%{stroke-dashoffset:-712.00000;animation-timing-function:cubic-bezier(.333333,0.239859,.666667,0.573192)}
+      39.58899%{stroke-dashoffset:-773.00000;animation-timing-function:cubic-bezier(.333333,0.389694,.666667,0.723027)}
+      44.13422%{stroke-dashoffset:-873.00000;animation-timing-function:cubic-bezier(.333333,0.447917,.666667,0.781250)}
+      49.27956%{stroke-dashoffset:-943.00000;animation-timing-function:cubic-bezier(.333333,0.666667,.666667,1.000000)}
+      56%,96%{stroke-dashoffset:-973}
+      98%,100%{stroke-dashoffset:27}
+    }
+    @keyframes sm-tipgroup{
+      0%,3.5%,100%{opacity:0}
+      9%{opacity:.72}
+      46%{opacity:.82}
+      56%,98%{opacity:0}
+    }
+    .sm-fit,.sm-cross-fit{transform-box:view-box;transform-origin:380px 117px}
+    @media(min-aspect-ratio:2/1){.sm-fit{transform:translateY(25px)}.sm-cross-fit{transform:scale(.82)}}
+    @media(min-aspect-ratio:3/1){.sm-fit{transform:translateY(46px)}.sm-cross-fit{transform:scale(.58)}}
+    @media(min-aspect-ratio:4/1){.sm-fit{transform:translateY(56px)}.sm-cross-fit{transform:scale(.44)}}
+    @media(prefers-reduced-motion:reduce){
+      .sm-wave,.sm-cross,.sm-draw,.sm-tip,.sm-tipgroup{animation:none}
+    }
+  </style>
+  <g class="sm-fit">
+    <circle class="sm-wave" cx="380" cy="117" r="152" fill="url(#sm-wave)"/>
+    <g class="sm-cross-fit">
+      <g transform="translate(376 134) scale(.7)">
+        <g class="sm-cross" stroke-linecap="round" stroke-linejoin="round">
+          <path class="sm-draw" d="M22-112 C12-75 1 32-13 104 C-15 58-3 3 26-24 C49-46 78-49 90-48 C50-38 4-23-80-34" pathLength="1000" stroke="#efc178" stroke-width="24" stroke-opacity=".024"/>
+          <path class="sm-draw" d="M22-112 C12-75 1 32-13 104 C-15 58-3 3 26-24 C49-46 78-49 90-48 C50-38 4-23-80-34" pathLength="1000" stroke="#efc178" stroke-width="15" stroke-opacity=".045"/>
+          <path class="sm-draw" d="M22-112 C12-75 1 32-13 104 C-15 58-3 3 26-24 C49-46 78-49 90-48 C50-38 4-23-80-34" pathLength="1000" stroke="#f4d28d" stroke-width="8" stroke-opacity=".14"/>
+          <path class="sm-draw" d="M22-112 C12-75 1 32-13 104 C-15 58-3 3 26-24 C49-46 78-49 90-48 C50-38 4-23-80-34" pathLength="1000" stroke="url(#sm-ink)" stroke-width="3.2"/>
+          <path class="sm-draw" d="M22-112 C12-75 1 32-13 104 C-15 58-3 3 26-24 C49-46 78-49 90-48 C50-38 4-23-80-34" pathLength="1000" stroke="#fff1d2" stroke-width=".9" stroke-opacity=".58"/>
+          <g class="sm-tipgroup">
+            <path class="sm-tip" d="M22-112 C12-75 1 32-13 104 C-15 58-3 3 26-24 C49-46 78-49 90-48 C50-38 4-23-80-34" pathLength="1000" stroke="#ffe0a2" stroke-width="10" stroke-opacity=".19"/>
+            <path class="sm-tip" d="M22-112 C12-75 1 32-13 104 C-15 58-3 3 26-24 C49-46 78-49 90-48 C50-38 4-23-80-34" pathLength="1000" stroke="#fff7df" stroke-width="3.7" stroke-opacity=".85"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
