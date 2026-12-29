@@ -46,7 +46,7 @@ const Contacts: FC<IContacts> = () => {
                 style={{ position: "relative", overflow: "hidden" }}
               >
                 <Image
-                  src="/assets/pastor.jpeg"
+                  src="/assets/pastor.webp"
                   fill
                   sizes="200px"
                   priority

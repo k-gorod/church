@@ -2,4 +2,7 @@ html,
 body {
   margin: 0;
   padding: 0;
+  background: url('/assets/svg-hero.svg') center/cover no-repeat, url('/assets/stars.svg') center/cover no-repeat rgb(30, 34, 37);
+  background-attachment: fixed;
+  min-height: 100vh;
 }
