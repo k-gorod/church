@@ -1,10 +1,14 @@
 @import "../../styles/constants.scss";
 
+$contacts-mask: linear-gradient(to bottom, transparent 0%, black 8%);
+
 .app_block {
-  &_contacts {
-    background: $backgroun-main;
+    &_contacts {
+    background: url('/assets/background-template.svg') repeat, $backgroun-main;
     padding: 20px 0 60px;
     display: grid;
+    -webkit-mask-image: $contacts-mask;
+    mask-image: $contacts-mask;
 
     &_link {
       color: rgba(255, 255, 255, 0.8);

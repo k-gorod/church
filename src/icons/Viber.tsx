@@ -3,7 +3,6 @@ import React, { type FC } from "react";
 interface IViber {}
 
 const Viber: FC<IViber> = () => {
-  console.log("Viber");
 
   return (
     <svg

@@ -3,8 +3,6 @@ import React, { type FC } from "react";
 interface IYouTube {}
 
 export const YouTube: FC<IYouTube> = () => {
-  console.log("YouTube");
-
   return (
     <svg
       width="48"

@@ -3,7 +3,6 @@ import React, { type FC } from "react";
 interface ITikTok {}
 
 const TikTok: FC<ITikTok> = () => {
-  console.log("TikTok");
 
   return (
     <svg

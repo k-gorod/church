@@ -1,6 +1,19 @@
 # Light to the world church application
 
----
+Next.js (App Router) + React 19 + TypeScript + Sass.
 
-_node: v21.1.0_ \
-_react: v18.2.0_
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:4444
+
+## Production
+
+```bash
+npm run build
+npm run start
+```

@@ -1,6 +1,5 @@
-import BackgroundVideo from "components/BackgroundVideo";
-import React, { useRef, type FC, useEffect } from "react";
-import video from "../../assets/background.mp4";
+import React, { useRef, type FC } from "react";
+import Image from "next/image";
 
 import "./index.scss";
 import { useAnim } from "anim-react";
@@ -33,7 +32,16 @@ const FirstBlock: FC<IFirstBlock> = () => {
 
   return (
     <div ref={firstBlockRef} className="app_block app_block_firstBlock">
-      <BackgroundVideo src={video} />
+      <div style={{ position: "fixed", top: 0, left: 0, width: "100%", height: "100vh", zIndex: -1, background: "url('/assets/stars.svg') rgb(30, 34, 37)" }}>
+        <Image
+          src="/assets/svg-hero.svg"
+          fill
+          priority
+          alt="Hero background"
+          className="app_block_firstBlock_hero"
+          style={{ objectFit: "cover", objectPosition: "center" }}
+        />
+      </div>
       <div className="app_block_firstBlock_textPart">
         <h1 ref={titleRef} className="app_block_firstBlock_title">
           Свет Миру

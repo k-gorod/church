@@ -9,8 +9,6 @@ const VideoSlide: FC<IVideoSlide> = ({ data, transition }) => {
   const onVideoSildeClick = useCallback(() => {
     if (!data?.url) return;
 
-    console.log(data);
-
     const link = document.createElement("a");
     link.setAttribute("href", data.url);
     link.setAttribute("target", "_blank");

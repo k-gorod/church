@@ -1,29 +1,23 @@
-import womenImage from "../../assets/women.jpeg";
-import kidsImage from "../../assets/kids.jpeg";
-import lightUpImage from "../../assets/light-up.jpeg";
-import alfaImage from "../../assets/alfa.jpg";
-import festImage from "../../assets/fest.jpg";
-
 export const aboutUsSlides = [
   {
     text: "Family Fest",
-    src: festImage,
+    src: "/assets/fest.jpg",
   },
 
   {
     text: "Альфа-курс",
-    src: alfaImage,
+    src: "/assets/alfa.jpg",
   },
   {
     text: "Женские вечера",
-    src: womenImage,
+    src: "/assets/women.jpeg",
   },
   {
     text: "Молодежки",
-    src: lightUpImage,
+    src: "/assets/light-up.jpeg",
   },
   {
     text: "Детские встречи",
-    src: kidsImage,
+    src: "/assets/kids.jpeg",
   },
 ];

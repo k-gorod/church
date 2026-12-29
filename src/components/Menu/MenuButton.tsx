@@ -1,5 +1,5 @@
 import { AppStateContext } from "context/AppState";
-import React, { useContext, useEffect, type FC } from "react";
+import React, { useContext, type FC } from "react";
 
 interface IMenuButton {}
 
@@ -9,10 +9,6 @@ const MenuButton: FC<IMenuButton> = () => {
   const onButtonClick = () => {
     setMenuIsActive?.((prev) => !prev);
   };
-
-  useEffect(() => {
-    console.log(menuIsActive);
-  }, [menuIsActive]);
 
   return (
     <div className="app_menu_button" onClick={onButtonClick}>

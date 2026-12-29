@@ -1,5 +1,9 @@
 dist/
 
+.next/
+
+*.tsbuildinfo
+
 node_modules/
 
 .vscode/

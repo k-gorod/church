@@ -1,5 +1,5 @@
 import React, { useRef, type FC } from "react";
-import image from "../../assets/pastor.jpeg";
+import Image from "next/image";
 import BlockHeading from "components/BlockHeading";
 import Telegram from "icons/Telegram";
 import YouTube from "icons/YouTube";
@@ -36,25 +36,35 @@ const Contacts: FC<IContacts> = () => {
           </a>
         </div>
 
-        <div
-          ref={pastorRef}
-          className="app_block_contacts_pastor contacts_pastor"
-        >
-          <div>
-            <div
-              className="app_block_contacts_pastor_image"
-              style={{ background: `center / cover url(${image})` }}
-            ></div>
-            <p className="app_block_contacts_pastor_text">Олег Козлов</p>
-            <p className="app_block_contacts_pastor_text_underline">
-              {" "}
-              Пастор Церкви
-            </p>
+          <div
+            ref={pastorRef}
+            className="app_block_contacts_pastor contacts_pastor"
+          >
+            <div>
+              <div
+                className="app_block_contacts_pastor_image contacts_pastor_image_wrapper"
+                style={{ position: "relative", overflow: "hidden" }}
+              >
+                <Image
+                  src="/assets/pastor.jpeg"
+                  fill
+                  sizes="200px"
+                  priority
+                  alt="Олег Козлов"
+                  className="contacts_pastor_image"
+                  style={{ objectFit: "cover", objectPosition: "center" }}
+                />
+              </div>
+              <p className="app_block_contacts_pastor_text">Олег Козлов</p>
+              <p className="app_block_contacts_pastor_text_underline">
+                {" "}
+                Пастор Церкви
+              </p>
+            </div>
           </div>
-        </div>
         <div className="contacts_socials">
           {socials.map(({ icon, text, url }) => (
-            <SocialBage icon={icon} text={text} url={url} />
+            <SocialBage key={url} icon={icon} text={text} url={url} />
           ))}
         </div>
       </div>

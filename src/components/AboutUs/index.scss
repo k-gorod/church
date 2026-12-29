@@ -1,12 +1,16 @@
 @import "../../styles/constants.scss";
 
+$block-mask: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+
 .app {
   &_block {
-    &_aboutUs {
-      padding: 20px 0 60px;
-      background: $backgroun-main;
+      &_aboutUs {
+      padding: 40px 0 100px;
+      background: url('/assets/background-template.svg') repeat, $backgroun-main;
       text-align: center;
       overflow: hidden;
+      -webkit-mask-image: $block-mask;
+      mask-image: $block-mask;
 
       &_text {
         color: white;
